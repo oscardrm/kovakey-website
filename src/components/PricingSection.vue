@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { Check } from 'lucide-vue-next'
+import { Check, Code, Download, KeyRound, ServerOff } from 'lucide-vue-next'
 import { useContent } from '../i18n'
 
 const t = useContent().pricing
 const annual = ref(true)
+const trustIcons = [Code, KeyRound, ServerOff, Download]
 </script>
 
 <template>
@@ -13,6 +14,7 @@ const annual = ref(true)
       <div class="band-head">
         <h2>{{ t.title }}</h2>
         <p>{{ t.lead }}</p>
+        <p class="universal">{{ t.universal }}</p>
       </div>
 
       <div class="plans">
@@ -38,6 +40,7 @@ const annual = ref(true)
             {{ annual ? t.premium.annualPeriod : t.premium.monthlyPeriod }}
           </p>
           <p class="saving">{{ annual ? t.premium.annualNote : t.premium.monthlyNote }}</p>
+          <p class="trial">{{ t.premium.trial }}</p>
           <p class="about">{{ t.premium.text }}</p>
           <ul>
             <li v-for="item in t.premium.items" :key="item"><Check :size="18" /> {{ item }}</li>
@@ -60,6 +63,19 @@ const annual = ref(true)
           </div>
         </article>
       </div>
+
+      <section class="trust" :aria-label="t.trust.title">
+        <h3>{{ t.trust.title }}</h3>
+        <ul>
+          <li v-for="(item, i) in t.trust.items" :key="item.title">
+            <component :is="trustIcons[i]" :size="20" aria-hidden="true" />
+            <div>
+              <b>{{ item.title }}</b>
+              <p>{{ item.text }}</p>
+            </div>
+          </li>
+        </ul>
+      </section>
 
       <ul class="notes">
         <li v-for="note in t.notes" :key="note">{{ note }}</li>
@@ -198,6 +214,57 @@ const annual = ref(true)
   font-size: 1.5rem;
   letter-spacing: -0.02em;
 }
+.universal {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--paper);
+  border: 1px solid var(--line-light);
+  font-weight: 600;
+  color: var(--text);
+}
+.trial {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--brass);
+  color: var(--brass);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.trust {
+  margin-top: 36px;
+  padding: clamp(22px, 3vw, 30px);
+  border: 1px solid var(--line-light);
+  border-radius: 22px;
+  background: var(--paper);
+}
+.trust h3 {
+  font-size: 1.2rem;
+}
+.trust ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 16px;
+}
+.trust li {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: 10px;
+}
+.trust li svg {
+  margin-top: 2px;
+  color: var(--brass-ink);
+}
+.trust li p {
+  margin-top: 2px;
+  font-size: 0.93rem;
+  color: var(--text-soft);
+}
 .notes {
   display: grid;
   gap: 4px;
@@ -207,6 +274,14 @@ const annual = ref(true)
 }
 @media (max-width: 920px) {
   .plans {
+    grid-template-columns: 1fr;
+  }
+  .trust ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .trust ul {
     grid-template-columns: 1fr;
   }
 }
