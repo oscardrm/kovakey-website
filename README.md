@@ -1,6 +1,6 @@
 # kovakey-website
 
-Marketing website for **KovaKey**, a local-first, zero-knowledge password manager. The vault is encrypted on the user's device and synced through their own cloud (Google Drive, iCloud or OneDrive). KovaKey runs no servers.
+Marketing website for **KovaKey**, a local-first, zero-knowledge password manager. The vault is encrypted on the user's device and synced through their own cloud (Google Drive or iCloud). KovaKey runs no servers.
 
 The site is bilingual (English at `/`, Spanish at `/es`) and includes interactive demos: a live encryption demo (AES-256-GCM in the browser) and a password generator.
 
