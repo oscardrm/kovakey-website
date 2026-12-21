@@ -211,7 +211,7 @@ export const es = {
   },
   pricing: {
     title: 'Un precio justo, porque no mantenemos servidores',
-    lead: 'Empieza gratis, sin límite de contraseñas. Paga para sincronizar, compartir y tener códigos 2FA, por suscripción o una sola vez.',
+    lead: 'Empieza gratis, con sincronización incluida y 25 elementos. Paga por elementos ilimitados, bóvedas compartidas y códigos 2FA, por suscripción o una sola vez.',
     universal: 'Una sola compra desbloquea Premium en tu iPhone, iPad y Mac.',
     monthly: 'Mensual',
     annual: 'Anual',
@@ -220,10 +220,10 @@ export const es = {
       name: 'Gratis',
       price: 'USD 0',
       period: 'para siempre',
-      text: 'El gestor completo en un dispositivo.',
+      text: 'El gestor completo, sincronizado con tu propia nube.',
       items: [
-        'Contraseñas y elementos ilimitados',
-        'Una bóveda',
+        '25 elementos activos',
+        'Una bóveda, sincronizada con iCloud o Google Drive',
         'Autocompletado y passkeys',
         'Generador de contraseñas',
         'Importar y exportar tus datos',
@@ -238,14 +238,16 @@ export const es = {
       annualPrice: 'USD 17,99',
       annualPeriod: 'al año',
       annualNote: 'Equivale a USD 1,50 al mes: 25 % menos que el plan mensual.',
-      text: 'Tus bóvedas en todos tus dispositivos.',
+      text: 'Sin límite de elementos y con más de una bóveda.',
       trial: 'Pruébalo gratis 14 días con el plan anual.',
       items: [
         'Todo lo del plan gratis',
-        'Sincronización con tu propia nube: Google Drive, o iCloud en dispositivos Apple',
+        'Elementos ilimitados',
+        'Bóvedas ilimitadas',
         'Bóvedas compartidas',
         'Códigos 2FA (TOTP)',
-        'Bóvedas ilimitadas',
+        'Archivos adjuntos',
+        'Varias nubes conectadas a la vez',
       ],
     },
     lifetime: {
@@ -259,8 +261,8 @@ export const es = {
       items: ['Todo lo de Premium', 'Un solo pago', 'Incluye las actualizaciones futuras'],
     },
     notes: [
-      'Si Premium termina, no se borra nada: tus bóvedas siguen funcionando en tu dispositivo. Se pausa la sincronización y, 30 días después, dejan de mostrarse los códigos 2FA (tus secretos 2FA siguen guardados).',
-      'En Windows y en la extensión del navegador no se venderá nada: solo sincronizarán, mediante Google Drive, una bóveda creada con una app de Apple o Android de pago.',
+      'Los elementos a partir del 25 siguen visibles y se pueden exportar, pero no se autocompletan, copian ni editan; siempre puedes mandar uno a la papelera para liberar un hueco. Si Premium termina, no se borra nada y tu primera bóveda sigue sincronizando; 30 días después dejan de mostrarse los códigos 2FA (tus secretos 2FA siguen guardados).',
+      'En Windows y en la extensión del navegador no se vende nada: abren tu bóveda sincronizada mediante Google Drive y leen tu estado Premium de la propia bóveda.',
       'Los precios se ajustan por país en la tienda de aplicaciones, así que en tu moneda puede ser menos.',
       'Precios previstos para el lanzamiento. Pueden cambiar antes de esa fecha.',
     ],
@@ -333,6 +335,8 @@ export const es = {
     rights: 'KovaKey',
     privacy: 'Política de privacidad',
     privacyHref: '/es/privacidad',
+    docs: 'Documentación',
+    docsHref: '/es/docs',
   },
 }
 

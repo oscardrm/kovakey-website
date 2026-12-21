@@ -32,9 +32,9 @@ export const privacy: Record<Lang, PrivacyContent> = {
   es: {
     lang: 'es',
     metaTitle: 'Política de privacidad · KovaKey',
-    metaDescription: 'Qué datos guarda KovaKey, dónde los guarda y qué hace con los datos de Google Drive.',
+    metaDescription: 'Qué datos guarda KovaKey, dónde los guarda y qué hace con los datos de Google Drive e iCloud.',
     title: 'Política de privacidad',
-    effective: 'Fecha de entrada en vigor: 18 de noviembre de 2026.',
+    effective: 'Fecha de entrada en vigor: 13 de diciembre de 2026.',
     contactLabel: 'Contacto',
     back: 'Volver a KovaKey',
     homeHref: '/es',
@@ -71,9 +71,29 @@ export const privacy: Record<Lang, PrivacyContent> = {
         link: { label: 'Google API Services User Data Policy', href: userDataPolicy },
       },
       {
+        title: 'iCloud (opcional)',
+        paragraphs: [
+          'En las apps de Apple puedes sincronizar tu bóveda a través de tu propia cuenta de iCloud. Solo se sube la bóveda cifrada; Apple no puede leer su contenido y KovaKey no tiene acceso a tu cuenta.',
+          'Si compartes una bóveda por iCloud, Apple da acceso al archivo cifrado a las personas que invites.',
+        ],
+      },
+      {
         title: 'Comprobación de contraseñas filtradas (opcional)',
         paragraphs: [
           'La comprobación de filtraciones está desactivada por defecto. Si la activas, se envían a Have I Been Pwned los cinco primeros caracteres del hash de tus contraseñas, nunca la contraseña ni el hash completo. El servicio puede ver tu dirección IP. Puedes desactivarla en cualquier momento.',
+        ],
+      },
+      {
+        title: 'Iconos de sitios (opcional)',
+        paragraphs: [
+          'En las apps de iPhone, iPad y Mac puedes activar los iconos de sitios. Está desactivado por defecto. Si lo activas, la app pide el icono directamente al sitio web de cada login: el sitio recibe la petición de su dominio y puede ver tu dirección IP. Nunca se envían tu usuario, tu contraseña ni la dirección completa, y no interviene ningún servicio de terceros ni de KovaKey. La petición se hace cuando la app muestra el login. Un icono guardado se renueva pasados 30 días; si un sitio no entrega ninguno, se puede volver a pedir la próxima vez que abras la app.',
+          'Los iconos se guardan cifrados solo en tu dispositivo y no se sincronizan. Al desactivar la opción se borran.',
+        ],
+      },
+      {
+        title: 'Compras',
+        paragraphs: [
+          'Premium se compra a través de la App Store. Apple gestiona el pago; KovaKey no recibe los datos de tu tarjeta.',
         ],
       },
       {
@@ -94,7 +114,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
       {
         title: 'Borrar tus datos',
         paragraphs: [
-          'Al desinstalar KovaKey se borran los datos locales de tu dispositivo. Los archivos que hayas guardado en Google Drive siguen en tu Drive hasta que los borres desde Google Drive o desde la app (en bóvedas compartidas, «Eliminar para todos»). Puedes quitarle a KovaKey el acceso a tu cuenta de Google en cualquier momento desde myaccount.google.com/permissions.',
+          'Al desinstalar KovaKey se borran los datos locales de tu dispositivo. Los datos que hayas guardado en iCloud siguen en tu cuenta hasta que los borres desde la app o desde los ajustes de iCloud. Los archivos que hayas guardado en Google Drive siguen en tu Drive hasta que los borres desde Google Drive o desde la app (en bóvedas compartidas, «Eliminar para todos»). Puedes quitarle a KovaKey el acceso a tu cuenta de Google en cualquier momento desde myaccount.google.com/permissions.',
         ],
       },
       {
@@ -106,9 +126,9 @@ export const privacy: Record<Lang, PrivacyContent> = {
   en: {
     lang: 'en',
     metaTitle: 'Privacy policy · KovaKey',
-    metaDescription: 'What KovaKey stores, where it stores it, and what it does with Google Drive data.',
+    metaDescription: 'What KovaKey stores, where it stores it, and what it does with Google Drive and iCloud data.',
     title: 'Privacy policy',
-    effective: 'Effective date: November 18, 2026.',
+    effective: 'Effective date: December 13, 2026.',
     contactLabel: 'Contact',
     back: 'Back to KovaKey',
     homeHref: '/',
@@ -145,9 +165,29 @@ export const privacy: Record<Lang, PrivacyContent> = {
         link: { label: 'Google API Services User Data Policy', href: userDataPolicy },
       },
       {
+        title: 'iCloud (optional)',
+        paragraphs: [
+          'In the Apple apps you can sync your vault through your own iCloud account. Only the encrypted vault is uploaded; Apple cannot read its contents and KovaKey has no access to your account.',
+          'If you share a vault through iCloud, Apple gives the people you invite access to the encrypted file.',
+        ],
+      },
+      {
         title: 'Breached-password check (optional)',
         paragraphs: [
           'The breach check is off by default. If you turn it on, the first five characters of the hash of your passwords are sent to Have I Been Pwned, never the password or the full hash. The service can see your IP address. You can turn it off at any time.',
+        ],
+      },
+      {
+        title: 'Site icons (optional)',
+        paragraphs: [
+          'In the iPhone, iPad and Mac apps you can turn on site icons. It is off by default. If you turn it on, the app asks each login\'s website directly for its icon: the site receives a request for its domain and can see your IP address. Your username, password and the full address are never sent, and no third-party or KovaKey service is involved. The request is made when the app shows the login. A saved icon is renewed after 30 days; if a site returns none, it may be asked again the next time you open the app.',
+          'Icons are stored encrypted on your device only and are not synced. Turning the option off deletes them.',
+        ],
+      },
+      {
+        title: 'Purchases',
+        paragraphs: [
+          'Premium is bought through the App Store. Apple handles the payment; KovaKey does not receive your card details.',
         ],
       },
       {
@@ -168,7 +208,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
       {
         title: 'Deleting your data',
         paragraphs: [
-          'Deleting KovaKey removes its local data from your device. Files you saved in Google Drive stay in your Drive until you delete them from Google Drive or from the app (for shared vaults, "Delete for everyone"). You can remove KovaKey\'s access to your Google account at any time at myaccount.google.com/permissions.',
+          'Deleting KovaKey removes its local data from your device. Data you saved in iCloud stays in your account until you delete it from the app or from iCloud settings. Files you saved in Google Drive stay in your Drive until you delete them from Google Drive or from the app (for shared vaults, "Delete for everyone"). You can remove KovaKey\'s access to your Google account at any time at myaccount.google.com/permissions.',
         ],
       },
       {
