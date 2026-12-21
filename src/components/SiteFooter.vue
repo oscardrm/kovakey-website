@@ -18,10 +18,7 @@ const year = new Date().getFullYear()
     <div class="wrap base">
       <p><b>KovaKey</b> {{ t.footer.tagline }}</p>
       <p>{{ t.footer.noTracking }}</p>
-      <p class="links">
-        <RouterLink class="privacy" :to="t.footer.docsHref">{{ t.footer.docs }}</RouterLink>
-        <RouterLink class="privacy" :to="t.footer.privacyHref">{{ t.footer.privacy }}</RouterLink>
-      </p>
+      <p><RouterLink class="privacy" :to="t.footer.privacyHref">{{ t.footer.privacy }}</RouterLink></p>
       <p>© {{ year }} {{ t.footer.rights }}</p>
     </div>
   </footer>
@@ -60,11 +57,6 @@ const year = new Date().getFullYear()
 .privacy {
   color: var(--on-dark-soft);
   text-underline-offset: 3px;
-}
-.links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 20px;
 }
 .privacy:hover {
   color: var(--on-dark);

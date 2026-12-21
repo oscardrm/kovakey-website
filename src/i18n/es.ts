@@ -335,8 +335,6 @@ export const es = {
     rights: 'KovaKey',
     privacy: 'Política de privacidad',
     privacyHref: '/es/privacidad',
-    docs: 'Documentación',
-    docsHref: '/es/docs',
   },
 }
 

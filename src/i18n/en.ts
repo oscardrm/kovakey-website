@@ -337,7 +337,5 @@ export const en: Content = {
     rights: 'KovaKey',
     privacy: 'Privacy policy',
     privacyHref: '/privacy',
-    docs: 'Docs',
-    docsHref: '/docs',
   },
 }
