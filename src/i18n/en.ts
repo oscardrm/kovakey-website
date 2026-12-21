@@ -114,7 +114,7 @@ export const en: Content = {
       {
         icon: 'share',
         title: 'Shared vaults',
-        text: 'Share a vault with your family or team from your Google Drive, protected by its own password.',
+        text: 'Share a vault with your family or team through Google Drive, protected by its own password, or through iCloud between iPhones, with no password to send.',
       },
       {
         icon: 'dev',
@@ -124,7 +124,7 @@ export const en: Content = {
       {
         icon: 'copy',
         title: 'One-tap copy',
-        text: 'Tap a field and it is copied. The clipboard clears itself a few seconds later.',
+        text: 'Tap a field and it is copied. The clipboard clears itself after 45 seconds, or the time you choose.',
       },
       {
         icon: 'categories',
@@ -134,7 +134,7 @@ export const en: Content = {
       {
         icon: 'import',
         title: 'Import and export',
-        text: 'Bring your vault over from Enpass with a guided wizard. Export any time, encrypted or as JSON and CSV.',
+        text: 'Bring your logins over from Enpass, 1Password, Bitwarden, Chrome, Edge, Firefox or Safari with a guided wizard. Export any time, encrypted or as JSON and CSV.',
       },
       {
         icon: 'trash',
@@ -167,8 +167,8 @@ export const en: Content = {
         text: 'After inactivity, when the app goes to the background, or when the screen locks. Locking wipes the keys from memory.',
       },
       {
-        title: 'One optional connection',
-        text: 'The breach check is off by default. If you turn it on, only the first 5 characters of a hash leave your device, never the password.',
+        title: 'Two optional connections',
+        text: 'Both are off by default. The breach check sends only the first 5 characters of a hash, never the password. Site icons ask each website for its icon, so that site sees your IP address, never your data.',
       },
     ],
     limitsTitle: 'What you should know before you trust us',
@@ -287,7 +287,7 @@ export const en: Content = {
       { name: 'Android', status: 'Later', text: 'Native app with autofill and fingerprint unlock.' },
     ],
     sync: 'Sync: Google Drive, and iCloud on Apple devices.',
-    langs: 'The app comes in English and Spanish, with light, dark and dark blue themes.',
+    langs: 'The app comes in English and Spanish, with KovaKey, light and dark themes.',
   },
   faq: {
     title: 'Common questions',
@@ -306,15 +306,15 @@ export const en: Content = {
       },
       {
         q: 'How do I share passwords with someone?',
-        a: 'You create a shared vault with its own password and give them access to the file from the app. You hand over the password yourself through another channel, in person or on a call. It never travels through the app or by email.',
+        a: 'On Google Drive, you create a shared vault with its own password and give them access to the file from the app. You hand over the password yourself through another channel, in person or on a call. It never travels through the app or by email. Between iPhones you can also share through iCloud with an invitation, with no password to send.',
       },
       {
         q: 'Does the app connect to the internet?',
-        a: 'Only to the cloud you set up, to sync the encrypted file. The single exception is the breach check, which is optional and off by default.',
+        a: 'Only to the cloud you set up, to sync the encrypted file. The exceptions are the breach check and site icons, both optional and off by default.',
       },
       {
         q: 'Can I bring my passwords from another manager?',
-        a: 'Today you can import from Enpass. Importers for Bitwarden, 1Password and generic CSV come later.',
+        a: 'Yes. The import wizard reads Enpass, 1Password (1PUX or CSV), Bitwarden (JSON or CSV), Chrome, Edge, Firefox and Safari exports, and KovaKey files.',
       },
       {
         q: 'If I buy Premium on my iPhone, do I pay again on my Mac or Android?',

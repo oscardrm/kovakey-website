@@ -112,7 +112,7 @@ export const es = {
       {
         icon: 'share',
         title: 'Bóvedas compartidas',
-        text: 'Comparte una bóveda con tu familia o tu equipo desde tu Google Drive, con su propia contraseña.',
+        text: 'Comparte una bóveda con tu familia o tu equipo mediante Google Drive, con su propia contraseña, o mediante iCloud entre iPhones, sin contraseña que enviar.',
       },
       {
         icon: 'dev',
@@ -122,7 +122,7 @@ export const es = {
       {
         icon: 'copy',
         title: 'Copia con un toque',
-        text: 'Tocas un campo y queda copiado. El portapapeles se limpia solo después de unos segundos.',
+        text: 'Tocas un campo y queda copiado. El portapapeles se limpia solo a los 45 segundos, o al tiempo que elijas.',
       },
       {
         icon: 'categories',
@@ -132,7 +132,7 @@ export const es = {
       {
         icon: 'import',
         title: 'Importa y exporta',
-        text: 'Trae tu bóveda desde Enpass con un asistente guiado. Exporta cuando quieras, cifrado o en JSON y CSV.',
+        text: 'Trae tus inicios de sesión desde Enpass, 1Password, Bitwarden, Chrome, Edge, Firefox o Safari con un asistente guiado. Exporta cuando quieras, cifrado o en JSON y CSV.',
       },
       {
         icon: 'trash',
@@ -165,8 +165,8 @@ export const es = {
         text: 'Por inactividad, al pasar a segundo plano o al bloquear la pantalla. Al bloquearse, las claves se borran de la memoria.',
       },
       {
-        title: 'Una sola conexión opcional',
-        text: 'La revisión de filtraciones está apagada por defecto. Si la activas, solo salen los primeros 5 caracteres de un hash, nunca la contraseña.',
+        title: 'Dos conexiones opcionales',
+        text: 'Las dos están apagadas por defecto. La revisión de filtraciones envía solo los primeros 5 caracteres de un hash, nunca la contraseña. Los iconos de sitios piden a cada sitio web su icono, así que ese sitio ve tu dirección IP, nunca tus datos.',
       },
     ],
     limitsTitle: 'Lo que debes saber antes de confiar en nosotros',
@@ -285,7 +285,7 @@ export const es = {
       { name: 'Android', status: 'Más adelante', text: 'App nativa con autocompletado y desbloqueo por huella.' },
     ],
     sync: 'Sincronización: Google Drive, e iCloud en dispositivos Apple.',
-    langs: 'La app está en español e inglés, con temas claro, oscuro y azul oscuro.',
+    langs: 'La app está en español e inglés, con temas KovaKey, claro y oscuro.',
   },
   faq: {
     title: 'Preguntas frecuentes',
@@ -304,15 +304,15 @@ export const es = {
       },
       {
         q: '¿Cómo comparto contraseñas con otra persona?',
-        a: 'Creas una bóveda compartida con su propia contraseña y le das acceso al archivo desde la app. La contraseña se la entregas tú por otro canal, en persona o por una llamada. Nunca viaja por la app ni por correo.',
+        a: 'En Google Drive, creas una bóveda compartida con su propia contraseña y le das acceso al archivo desde la app. La contraseña se la entregas tú por otro canal, en persona o por una llamada. Nunca viaja por la app ni por correo. Entre iPhones también puedes compartir por iCloud con una invitación, sin contraseña que enviar.',
       },
       {
         q: '¿La app se conecta a internet?',
-        a: 'Solo a la nube que tú configures, para sincronizar el archivo cifrado. La única excepción es la revisión de filtraciones, que es opcional y viene apagada.',
+        a: 'Solo a la nube que tú configures, para sincronizar el archivo cifrado. Las excepciones son la revisión de filtraciones y los iconos de sitios, ambas opcionales y apagadas por defecto.',
       },
       {
         q: '¿Puedo traer mis contraseñas desde otro gestor?',
-        a: 'Hoy puedes importar desde Enpass. Los importadores para Bitwarden, 1Password y CSV genérico vienen después.',
+        a: 'Sí. El asistente lee exportaciones de Enpass, 1Password (1PUX o CSV), Bitwarden (JSON o CSV), Chrome, Edge, Firefox y Safari, y archivos de KovaKey.',
       },
       {
         q: 'Si compro Premium en mi iPhone, ¿pago otra vez en el Mac o en Android?',
