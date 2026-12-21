@@ -112,6 +112,13 @@ export const privacy: Record<Lang, PrivacyContent> = {
         ],
       },
       {
+        title: 'Extensión para Chrome',
+        paragraphs: [
+          'La extensión guarda tu bóveda cifrada en el almacenamiento del navegador y la sincroniza con tu propio Google Drive, con el permiso drive.appdata (la copia de tu bóveda en una carpeta oculta). No envía nada a KovaKey.',
+          'Solo rellena un inicio de sesión cuando tú lo pides, en páginas HTTPS y en el sitio para el que se guardó. No lee el contenido de las páginas que visitas ni tu historial. Se bloquea sola cuando el equipo está inactivo o se bloquea la pantalla.',
+        ],
+      },
+      {
         title: 'Borrar tus datos',
         paragraphs: [
           'Al desinstalar KovaKey se borran los datos locales de tu dispositivo. Los datos que hayas guardado en iCloud siguen en tu cuenta hasta que los borres desde la app o desde los ajustes de iCloud. Los archivos que hayas guardado en Google Drive siguen en tu Drive hasta que los borres desde Google Drive o desde la app (en bóvedas compartidas, «Eliminar para todos»). Puedes quitarle a KovaKey el acceso a tu cuenta de Google en cualquier momento desde myaccount.google.com/permissions.',
@@ -203,6 +210,13 @@ export const privacy: Record<Lang, PrivacyContent> = {
         title: 'Device permissions',
         paragraphs: [
           "We use Face ID or Touch ID only to unlock the app on your device, if you turn it on. The AutoFill extension uses iOS's password system to fill your credentials in other apps and websites when you ask it to.",
+        ],
+      },
+      {
+        title: 'Chrome extension',
+        paragraphs: [
+          'The extension keeps your vault encrypted in the browser storage and syncs it through your own Google Drive, with the drive.appdata permission (the copy of your vault in a hidden folder). It sends nothing to KovaKey.',
+          'It fills a login only when you ask, on HTTPS pages and on the site the login was saved for. It does not read the content of the pages you visit or your browsing history. It locks itself when your computer is idle or the screen locks.',
         ],
       },
       {
