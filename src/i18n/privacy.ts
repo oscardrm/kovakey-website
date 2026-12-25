@@ -34,7 +34,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
     metaTitle: 'Política de privacidad · KovaKey',
     metaDescription: 'Qué datos guarda KovaKey, dónde los guarda y qué hace con los datos de Google Drive e iCloud.',
     title: 'Política de privacidad',
-    effective: 'Fecha de entrada en vigor: 13 de diciembre de 2026.',
+    effective: 'Fecha de entrada en vigor: 25 de diciembre de 2026.',
     contactLabel: 'Contacto',
     back: 'Volver a KovaKey',
     homeHref: '/es',
@@ -80,7 +80,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
       {
         title: 'Comprobación de contraseñas filtradas (opcional)',
         paragraphs: [
-          'La comprobación de filtraciones está desactivada por defecto. Si la activas, se envían a Have I Been Pwned los cinco primeros caracteres del hash de tus contraseñas, nunca la contraseña ni el hash completo. El servicio puede ver tu dirección IP. Puedes desactivarla en cualquier momento.',
+          'La comprobación de filtraciones está disponible en las apps de Apple y de Windows, y está desactivada por defecto. Si la activas, se envían a Have I Been Pwned los cinco primeros caracteres del hash de tus contraseñas, nunca la contraseña ni el hash completo. El servicio puede ver tu dirección IP. Puedes desactivarla en cualquier momento.',
         ],
       },
       {
@@ -93,7 +93,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
       {
         title: 'Compras',
         paragraphs: [
-          'Premium se compra a través de la App Store. Apple gestiona el pago; KovaKey no recibe los datos de tu tarjeta.',
+          'Premium se compra a través de la App Store o de Google Play. Apple o Google gestionan el pago; KovaKey no recibe los datos de tu tarjeta.',
         ],
       },
       {
@@ -109,6 +109,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
         title: 'Permisos del dispositivo',
         paragraphs: [
           'Usamos Face ID o Touch ID solo para desbloquear la app en tu dispositivo, si lo activas. La extensión de autocompletado usa el sistema de contraseñas de iOS para rellenar tus credenciales en otras apps y webs cuando tú lo pides.',
+          'En Android, el desbloqueo con huella o rostro usa el sistema biométrico del dispositivo; KovaKey no recibe tus datos biométricos. La cámara se usa solo cuando escaneas un código QR para añadir un código de un solo uso: la imagen se procesa en el dispositivo y no se guarda ni se envía. El autocompletado y las passkeys usan los servicios del sistema y solo entregan una credencial cuando tú la eliges. Para autocompletar, Android entrega a KovaKey la estructura del formulario en pantalla (la app o web y sus campos); si aceptas guardar un inicio de sesión, también el usuario y la contraseña que escribiste. Se procesa en el dispositivo. La conexión a Internet se usa para sincronizar con tu Google Drive; las compras las gestiona Google Play. Las bibliotecas de Google para el inicio de sesión y las compras incluidas en la app de Android se comunican con Google y pueden enviarle datos técnicos de diagnóstico, según la política de privacidad de Google. KovaKey no recibe esos datos.',
         ],
       },
       {
@@ -121,7 +122,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
       {
         title: 'Borrar tus datos',
         paragraphs: [
-          'Al desinstalar KovaKey se borran los datos locales de tu dispositivo. Los datos que hayas guardado en iCloud siguen en tu cuenta hasta que los borres desde la app o desde los ajustes de iCloud. Los archivos que hayas guardado en Google Drive siguen en tu Drive hasta que los borres desde Google Drive o desde la app (en bóvedas compartidas, «Eliminar para todos»). Puedes quitarle a KovaKey el acceso a tu cuenta de Google en cualquier momento desde myaccount.google.com/permissions.',
+          'Al desinstalar KovaKey se borran los datos locales de tu dispositivo. Los datos que hayas guardado en iCloud siguen en tu cuenta hasta que los borres desde la app o desde los ajustes de iCloud. Los archivos que hayas guardado en Google Drive siguen en tu Drive hasta que los borres desde Google Drive o desde la app (en bóvedas compartidas, «Eliminar para todos», que la app de Android no tiene). Puedes quitarle a KovaKey el acceso a tu cuenta de Google en cualquier momento desde myaccount.google.com/permissions.',
         ],
       },
       {
@@ -135,7 +136,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
     metaTitle: 'Privacy policy · KovaKey',
     metaDescription: 'What KovaKey stores, where it stores it, and what it does with Google Drive and iCloud data.',
     title: 'Privacy policy',
-    effective: 'Effective date: December 13, 2026.',
+    effective: 'Effective date: December 25, 2026.',
     contactLabel: 'Contact',
     back: 'Back to KovaKey',
     homeHref: '/',
@@ -181,7 +182,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
       {
         title: 'Breached-password check (optional)',
         paragraphs: [
-          'The breach check is off by default. If you turn it on, the first five characters of the hash of your passwords are sent to Have I Been Pwned, never the password or the full hash. The service can see your IP address. You can turn it off at any time.',
+          'The breach check is available in the Apple and Windows apps, and is off by default. If you turn it on, the first five characters of the hash of your passwords are sent to Have I Been Pwned, never the password or the full hash. The service can see your IP address. You can turn it off at any time.',
         ],
       },
       {
@@ -194,7 +195,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
       {
         title: 'Purchases',
         paragraphs: [
-          'Premium is bought through the App Store. Apple handles the payment; KovaKey does not receive your card details.',
+          'Premium is bought through the App Store or Google Play. Apple or Google handles the payment; KovaKey does not receive your card details.',
         ],
       },
       {
@@ -210,6 +211,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
         title: 'Device permissions',
         paragraphs: [
           "We use Face ID or Touch ID only to unlock the app on your device, if you turn it on. The AutoFill extension uses iOS's password system to fill your credentials in other apps and websites when you ask it to.",
+          'On Android, fingerprint or face unlock uses the device\'s biometric system; KovaKey never receives your biometric data. The camera is used only when you scan a QR code to add a one-time code: the image is processed on the device and is neither saved nor sent. Autofill and passkeys use the system services and hand over a credential only when you pick it. To autofill, Android gives KovaKey the structure of the form on screen (the app or website and its fields); if you accept saving a login, also the username and password you typed. This is processed on the device. The internet connection is used to sync with your Google Drive; purchases are handled by Google Play. Google\'s sign-in and billing libraries included in the Android app communicate with Google and may send it technical diagnostic data, under Google\'s privacy policy. KovaKey does not receive that data.',
         ],
       },
       {
@@ -222,7 +224,7 @@ export const privacy: Record<Lang, PrivacyContent> = {
       {
         title: 'Deleting your data',
         paragraphs: [
-          'Deleting KovaKey removes its local data from your device. Data you saved in iCloud stays in your account until you delete it from the app or from iCloud settings. Files you saved in Google Drive stay in your Drive until you delete them from Google Drive or from the app (for shared vaults, "Delete for everyone"). You can remove KovaKey\'s access to your Google account at any time at myaccount.google.com/permissions.',
+          'Deleting KovaKey removes its local data from your device. Data you saved in iCloud stays in your account until you delete it from the app or from iCloud settings. Files you saved in Google Drive stay in your Drive until you delete them from Google Drive or from the app (for shared vaults, "Delete for everyone", which the Android app does not have). You can remove KovaKey\'s access to your Google account at any time at myaccount.google.com/permissions.',
         ],
       },
       {
